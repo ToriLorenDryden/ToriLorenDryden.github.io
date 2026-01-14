@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tori Loren Dryden | Dark Poetry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dark poetry by Tori Loren Dryden">
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      background-color: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+    header {
+      background-color: #000;
+      padding: 90px 20px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 44px;
+      letter-spacing: 2px;
+      font-weight: normal;
+    }
+    header p {
+      margin-top: 12px;
+      font-size: 16px;
+      opacity: 0.8;
+      letter-spacing: 1px;
+    }
+    section {
+      max-width: 760px;
+      margin: 60px auto;
+      padding: 0 25px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: normal;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #222;
+      padding-bottom: 8px;
+      margin-bottom: 25px;
+    }
+    .book {
+      margin-top: 30px;
+    }
+    .coming {
+      font-style: italic;
+      opacity: 0.7;
+    }
+    a {
+      color: #c9c9c9;
+      text-decoration: none;
+      border-bottom: 1px solid #333;
+    }
+    a:hover {
+      color: #ffffff;
+      border-bottom-color: #666;
+    }
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 13px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tori Loren Dryden</h1>
+  <p>Dark Poetry</p>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>
+    Tori Loren Dryden writes dark poetry that explores grief, longing,
+    fractured identity, and the quiet violence of memory. The work
+    moves through shadow rather than spectacle, favoring emotional
+    honesty over ornament.
+  </p>
+</section>
+
+<section>
+  <h2>Book</h2>
+
+  <div class="book">
+    <h3>Untitled Poetry Collection</h3>
+    <p>
+      A collection of dark, intimate poems examining loss, desire,
+      silence, and survival. These poems sit with discomfort rather
+      than resolving it.
+    </p>
+    <p class="coming">Coming soon.</p>
+  </div>
+
+</section>
+
+<section>
+  <h2>Updates</h2>
+  <p>
+    To receive publication news and release announcements, join the mailing list.
+  </p>
+  <p class="coming">
+    Newsletter signup launching soon.
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    <a href="mailto:yourname@email.com">yourname@email.com</a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Tori Loren Dryden
+</footer>
+
+</body>
+</html>
